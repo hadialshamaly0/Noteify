@@ -1,0 +1,1 @@
+  IconData _getCategoryIcon(String category) { switch (category) { case 'Personal': return Icons.person_outline; case 'Work': return Icons.work_outline; case 'Ideas': return Icons.lightbulb_outline; case 'Reminders': return Icons.alarm; default: return Icons.folder_open; } }

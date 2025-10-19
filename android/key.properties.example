@@ -1,0 +1,6 @@
+storePassword=your_store_password_here
+keyPassword=your_key_password_here
+keyAlias=noteify-key
+storeFile=noteify-keystore.jks
+
+

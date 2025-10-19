@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Noteify - A secure, offline note-taking application">
+    <title>Privacy Policy - Noteify</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .lang-switch {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .lang-switch button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            margin: 0 10px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all 0.3s ease;
+        }
+
+        .lang-switch button:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+        }
+
+        .lang-switch button.active {
+            background: #764ba2;
+            box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+        }
+
+        .content {
+            padding: 40px 30px;
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        .section {
+            margin-bottom: 35px;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            border-left: 4px solid #667eea;
+        }
+
+        .section-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        .section h2 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .section p, .section ul {
+            color: #555;
+            font-size: 1.05em;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #666;
+            border-top: 2px solid #e9ecef;
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px 15px;
+            }
+            
+            .section {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="app-icon">📝</div>
+            <h1>Noteify</h1>
+            <p>Privacy Policy / سياسة الخصوصية</p>
+        </div>
+
+        <div class="lang-switch">
+            <button onclick="switchLang('en')" id="btn-en" class="active">English</button>
+            <button onclick="switchLang('ar')" id="btn-ar">العربية</button>
+        </div>
+
+        <!-- English Content -->
+        <div class="content lang-content active" id="content-en">
+            <div class="section">
+                <div class="section-icon">ℹ️</div>
+                <h2>Information We Collect</h2>
+                <p>Noteify is a <strong>fully offline</strong> note-taking application. We do not collect, store, or transmit any personal data to external servers. All your notes, images, and settings are stored locally on your device.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">💾</div>
+                <h2>Local Data Storage</h2>
+                <p>Your notes are stored securely on your device using Hive database. This includes:</p>
+                <ul>
+                    <li>Note titles and content</li>
+                    <li>Attached images</li>
+                    <li>Categories and tags</li>
+                    <li>User preferences and settings</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">🔒</div>
+                <h2>Data Security</h2>
+                <p>Since all data is stored locally on your device, you have full control over your information. We recommend:</p>
+                <ul>
+                    <li>Regular device backups</li>
+                    <li>Using device security features (PIN, fingerprint, etc.)</li>
+                    <li>Keeping your device operating system updated</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">📸</div>
+                <h2>Permissions</h2>
+                <p>Noteify may request the following permissions:</p>
+                <ul>
+                    <li><strong>Camera:</strong> To capture photos for your notes</li>
+                    <li><strong>Storage:</strong> To save and access images in your notes</li>
+                    <li>These permissions are used exclusively for app functionality</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">☁️</div>
+                <h2>No Cloud Sync</h2>
+                <p>We do not offer cloud synchronization. Your data remains exclusively on your device, ensuring maximum privacy and security.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">📊</div>
+                <h2>No Analytics or Tracking</h2>
+                <p>We do not use any analytics, tracking, or advertising services. Your usage patterns and personal information stay completely private. We never know what you write, how you use the app, or any other information about you.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">🌐</div>
+                <h2>Third-Party Services</h2>
+                <p>Noteify does not integrate with any third-party services or APIs that could access your data. The app works completely offline without any network communication.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">🔄</div>
+                <h2>Policy Updates</h2>
+                <p>We may update this privacy policy from time to time to reflect changes in the app or legal requirements. Changes will be reflected in the app and on this page with an updated date.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">📧</div>
+                <h2>Contact Us</h2>
+                <p>If you have any questions or concerns about this privacy policy, please contact us:</p>
+                <ul>
+                    <li>Email: support@noteify.app</li>
+                    <li>Through the app store listing</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Arabic Content -->
+        <div class="content lang-content" id="content-ar" dir="rtl">
+            <div class="section">
+                <div class="section-icon">ℹ️</div>
+                <h2>المعلومات التي نجمعها</h2>
+                <p>Noteify هو تطبيق <strong>غير متصل بالإنترنت بالكامل</strong> لتدوين الملاحظات. نحن لا نجمع أو نخزن أو ننقل أي بيانات شخصية إلى خوادم خارجية. جميع ملاحظاتك وصورك وإعداداتك يتم تخزينها محلياً على جهازك.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">💾</div>
+                <h2>التخزين المحلي للبيانات</h2>
+                <p>يتم تخزين ملاحظاتك بشكل آمن على جهازك باستخدام قاعدة بيانات Hive. يتضمن ذلك:</p>
+                <ul>
+                    <li>عناوين الملاحظات والمحتوى</li>
+                    <li>الصور المرفقة</li>
+                    <li>الفئات والوسوم</li>
+                    <li>تفضيلات المستخدم والإعدادات</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">🔒</div>
+                <h2>أمان البيانات</h2>
+                <p>نظراً لأن جميع البيانات مخزنة محلياً على جهازك، فأنت لديك السيطرة الكاملة على معلوماتك. نوصي بـ:</p>
+                <ul>
+                    <li>عمل نسخ احتياطية منتظمة للجهاز</li>
+                    <li>استخدام ميزات أمان الجهاز (PIN، بصمة الإصبع، إلخ)</li>
+                    <li>الحفاظ على تحديث نظام تشغيل جهازك</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">📸</div>
+                <h2>الأذونات المطلوبة</h2>
+                <p>قد يطلب Noteify الأذونات التالية:</p>
+                <ul>
+                    <li><strong>الكاميرا:</strong> لالتقاط الصور لملاحظاتك</li>
+                    <li><strong>التخزين:</strong> لحفظ الصور والوصول إليها في ملاحظاتك</li>
+                    <li>يتم استخدام هذه الأذونات حصرياً لوظائف التطبيق</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">☁️</div>
+                <h2>بدون مزامنة سحابية</h2>
+                <p>نحن لا نقدم خدمة المزامنة السحابية. تبقى بياناتك حصرياً على جهازك، مما يضمن أقصى قدر من الخصوصية والأمان.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">📊</div>
+                <h2>بدون تحليلات أو تتبع</h2>
+                <p>نحن لا نستخدم أي خدمات تحليلات أو تتبع أو إعلانات. تبقى أنماط استخدامك ومعلوماتك الشخصية خاصة تماماً. نحن لا نعرف أبداً ما تكتبه أو كيف تستخدم التطبيق أو أي معلومات أخرى عنك.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">🌐</div>
+                <h2>خدمات الطرف الثالث</h2>
+                <p>Noteify لا يتكامل مع أي خدمات أو واجهات برمجية من أطراف ثالثة يمكنها الوصول إلى بياناتك. التطبيق يعمل بشكل كامل دون اتصال بالإنترنت.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">🔄</div>
+                <h2>تحديثات السياسة</h2>
+                <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر لتعكس التغييرات في التطبيق أو المتطلبات القانونية. سيتم عكس التغييرات في التطبيق وعلى هذه الصفحة مع تاريخ محدث.</p>
+            </div>
+
+            <div class="section">
+                <div class="section-icon">📧</div>
+                <h2>اتصل بنا</h2>
+                <p>إذا كان لديك أي أسئلة أو استفسارات حول سياسة الخصوصية هذه، يرجى الاتصال بنا:</p>
+                <ul>
+                    <li>البريد الإلكتروني: support@noteify.app</li>
+                    <li>من خلال قائمة التطبيق في المتجر</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Last Updated / آخر تحديث: October 19, 2025</strong></p>
+            <p style="margin-top: 15px;">© 2025 Noteify. All rights reserved.</p>
+            <p>Made with ❤️ for note lovers</p>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Hide all language contents
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.lang-switch button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected language content
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+            
+            // Update direction
+            if (lang === 'ar') {
+                document.getElementById('content-ar').style.direction = 'rtl';
+            }
+        }
+    </script>
+</body>
+</html>
+
+
